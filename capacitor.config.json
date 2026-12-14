@@ -1,0 +1,16 @@
+{
+  "appId": "com.splitbill.demo",
+  "appName": "Split Bill",
+  "webDir": "www",
+  "server": {
+    "url": "https://ctpsplitbill-web.orangemoss-ffd1e12f.northcentralus.azurecontainerapps.io/",
+    "allowNavigation": [
+      "*.azurecontainerapps.io",
+      "github.com",
+      "*.github.com"
+    ]
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

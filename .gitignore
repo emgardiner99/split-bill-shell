@@ -1,0 +1,11 @@
+node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+ios/App/build/
+ios/DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
